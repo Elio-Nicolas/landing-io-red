@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { ArrowUpRight, ChevronLeft, ChevronRight, MapPin, PawPrint, Plus, X } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Check, ChevronLeft, ChevronRight, Clock3, MapPin, MessageCircle, PawPrint, Plus, X } from "lucide-react";
 
 const mibusImages = ["/MiBus-1.png", "/MiBus-2.png", "/MiBus-3.png"];
 
@@ -20,6 +20,62 @@ export default function Projects() {
           <h2 className="text-4xl font-bold tracking-tight text-[#0A2540] md:text-5xl">Ideas que se convierten en <span className="text-[#E11D48]">productos reales.</span></h2>
           <p className="mt-6 max-w-2xl text-base leading-8 text-slate-600">Además de desarrollar software a medida, impulsamos soluciones propias para necesidades concretas de nuestra comunidad.</p>
         </div>
+
+        <article className="group relative mb-8 overflow-hidden rounded-[28px] border border-[#173b5b] bg-[#0A2540] text-white shadow-xl shadow-slate-300/30">
+          <div className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full border-[42px] border-white/[0.04]" />
+          <div className="grid items-center gap-8 p-7 md:grid-cols-[1.05fr_0.95fr] md:p-11">
+            <div className="relative z-10">
+              <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-300/20 bg-emerald-300/10 px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-emerald-200">
+                <span className="h-1.5 w-1.5 rounded-full bg-emerald-300" /> Aplicación online
+              </span>
+              <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-rose-300">Un producto IORed</p>
+              <h3 className="text-3xl font-extrabold tracking-tight md:text-4xl">Agenda <span className="text-rose-400">IORed</span></h3>
+              <p className="mt-5 max-w-xl text-base leading-8 text-slate-300">
+                Tu agenda profesional, ordenada en un solo lugar. Administrá turnos, organizá tus horarios y prepará recordatorios para tus clientes sin depender de una agenda de papel.
+              </p>
+              <div className="mt-6 grid gap-3 text-sm text-slate-200 sm:grid-cols-2">
+                <span className="flex items-center gap-2"><Check size={16} className="text-emerald-300" /> Turnos y calendario</span>
+                <span className="flex items-center gap-2"><Check size={16} className="text-emerald-300" /> Datos de tus clientes</span>
+                <span className="flex items-center gap-2"><Check size={16} className="text-emerald-300" /> Prevención de superposiciones</span>
+                <span className="flex items-center gap-2"><Check size={16} className="text-emerald-300" /> Recordatorios por WhatsApp</span>
+              </div>
+              <a href="https://agenda-iored.vercel.app" target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 rounded-xl bg-[#E11D48] px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-rose-950/25 transition hover:-translate-y-0.5 hover:bg-rose-600">
+                Conocer Agenda IORed <ArrowUpRight size={17} />
+              </a>
+              <p className="mt-3 text-xs text-slate-400">Accedé desde la computadora o el celular.</p>
+            </div>
+
+            <div className="relative mx-auto w-full max-w-md">
+              <div className="absolute -inset-5 rounded-[32px] bg-gradient-to-br from-rose-500/20 via-sky-400/10 to-emerald-300/15 blur-2xl" />
+              <div className="relative overflow-hidden rounded-2xl border border-white/15 bg-[#F8FAFC] p-4 text-[#0A2540] shadow-2xl sm:p-5">
+                <div className="flex items-center justify-between border-b border-slate-200 pb-4">
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#E11D48] text-white"><CalendarDays size={19} /></span>
+                    <div><strong className="block text-sm">Mi agenda</strong><span className="text-[10px] text-slate-500">Vista semanal</span></div>
+                  </div>
+                  <span className="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-semibold text-slate-500">Esta semana</span>
+                </div>
+                <div className="grid grid-cols-5 gap-2 py-4 text-center">
+                  {["LUN","MAR","MIÉ","JUE","VIE"].map((day, index) => <div key={day}><span className="block text-[9px] font-bold tracking-wide text-slate-400">{day}</span><span className={`mx-auto mt-1 flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold ${index === 2 ? "bg-[#E11D48] text-white" : "text-slate-600"}`}>{12 + index}</span></div>)}
+                </div>
+                <div className="space-y-2">
+                  <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-3">
+                    <span className="text-xs font-bold text-slate-500">09:00</span><span className="h-8 w-1 rounded-full bg-sky-400" /><div className="min-w-0 flex-1"><strong className="block truncate text-xs">Consulta</strong><span className="text-[10px] text-slate-500">Turno agendado</span></div><Check size={15} className="text-emerald-600" />
+                  </div>
+                  <div className="flex items-center gap-3 rounded-xl border border-rose-100 bg-rose-50 p-3">
+                    <span className="text-xs font-bold text-slate-500">11:00</span><span className="h-8 w-1 rounded-full bg-[#E11D48]" /><div className="min-w-0 flex-1"><strong className="block truncate text-xs">Sesión</strong><span className="text-[10px] text-slate-500">Recordatorio pendiente</span></div><MessageCircle size={15} className="text-[#E11D48]" />
+                  </div>
+                  <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-3">
+                    <span className="text-xs font-bold text-slate-500">15:00</span><span className="h-8 w-1 rounded-full bg-emerald-400" /><div className="min-w-0 flex-1"><strong className="block truncate text-xs">Control</strong><span className="text-[10px] text-slate-500">Turno agendado</span></div><Clock3 size={15} className="text-slate-400" />
+                  </div>
+                </div>
+                <div className="mt-4 flex items-center justify-between rounded-xl bg-slate-100 px-3 py-2.5">
+                  <span className="text-[10px] font-semibold text-slate-500">Tu semana, más organizada</span><span className="text-[10px] font-bold text-[#E11D48]">Agenda IORed</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
 
         <div className="grid gap-6 lg:grid-cols-2">
           <article className="group flex min-h-[420px] flex-col overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">

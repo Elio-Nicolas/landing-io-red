@@ -11,7 +11,7 @@ import HowWeWork from "@/components/HowWeWork";
 export const metadata: Metadata = {
   title: "Desarrollo de software a medida y productos digitales",
   description:
-    "IORed Software Arg. desarrolla aplicaciones web, sistemas y productos digitales. Conocé MiFarma, MascotasVM y MiBus.",
+    "IORed Software Arg. desarrolla aplicaciones web, sistemas y productos digitales. Conocé Agenda IORed, MiFarma, MascotasVM, MiBus y ecommerceVM.",
 };
 
 export default function Home() {
