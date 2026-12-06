@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { ArrowUpRight, ChevronLeft, ChevronRight, MapPin, PawPrint, Plus, X } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Check, ChevronLeft, ChevronRight, Clock3, MapPin, MessageCircle, PawPrint, Plus, X } from "lucide-react";
 
 const mibusImages = ["/MiBus-1.png", "/MiBus-2.png", "/MiBus-3.png"];
 
