@@ -7,11 +7,12 @@ import Footer from "@/components/Footer";
 import Projects from "@/components/Projects";
 import type { Metadata } from "next";
 import HowWeWork from "@/components/HowWeWork";
+import IndustrialBranch from "@/components/IndustrialBranch";
 
 export const metadata: Metadata = {
-  title: "Desarrollo de software a medida y productos digitales",
+  title: "IORed | Ingeniería y Tecnología",
   description:
-    "IORed Software Arg. desarrolla aplicaciones web, sistemas y productos digitales. Conocé Agenda IORed, MiFarma, MascotasVM, MiBus y ecommerceVM.",
+    "IORed integra desarrollo de software, documentación técnica y soporte para entornos industriales. Servicios profesionales para empresas y proyectos.",
 };
 
 export default function Home() {
@@ -20,6 +21,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <IndustrialBranch />
         <Projects />
         <Services />
         <HowWeWork />

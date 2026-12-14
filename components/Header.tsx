@@ -4,10 +4,11 @@ import { useEffect, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
 const links = [
-  { href: "#projects", label: "Productos" },
-  { href: "#services", label: "Servicios" },
-  { href: "#process", label: "Proceso" },
-  { href: "#approach", label: "Enfoque" },
+  { href: "/ingenieria-industrial", label: "Ingeniería industrial" },
+  { href: "/#projects", label: "Productos" },
+  { href: "/#services", label: "Software" },
+  { href: "/#process", label: "Proceso" },
+  { href: "/#approach", label: "Enfoque" },
 ];
 
 export default function Header() {
@@ -26,18 +27,18 @@ export default function Header() {
       scrolled ? "bg-[#071626]/95 shadow-lg shadow-black/10" : "bg-[#071626]/80"
     }`}>
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
-        <a href="#top" className="group flex items-center gap-3" aria-label="IORed, inicio" onClick={() => setMenuOpen(false)}>
+        <a href="/" className="group flex items-center gap-3" aria-label="IORed, inicio" onClick={() => setMenuOpen(false)}>
           <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-rose-500 to-rose-700 text-sm font-extrabold tracking-tight shadow-lg shadow-rose-950/30">IO</span>
           <span className="flex flex-col leading-none">
             <span className="text-lg font-bold tracking-tight sm:text-xl">IORed</span>
-            <span className="mt-1 text-[10px] font-semibold tracking-[0.22em] text-slate-400">SOFTWARE ARG.</span>
+            <span className="mt-1 text-[10px] font-semibold tracking-[0.22em] text-slate-400">INGENIERÍA Y TECNOLOGÍA</span>
           </span>
         </a>
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Navegación principal">
+        <nav className="hidden items-center gap-7 md:flex" aria-label="Navegación principal">
           {links.map((link) => (
             <a key={link.href} href={link.href} className="text-sm font-medium text-slate-300 transition hover:text-white">{link.label}</a>
           ))}
-          <a href="#contact" className="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-[#0A2540] transition hover:bg-sky-100">
+          <a href="/#contact" className="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-[#0A2540] transition hover:bg-sky-100">
             Hablemos <ArrowUpRight size={16} />
           </a>
         </nav>
@@ -51,7 +52,7 @@ export default function Header() {
             {links.map((link) => (
               <a key={link.href} href={link.href} onClick={() => setMenuOpen(false)} className="rounded-lg px-3 py-3 text-sm font-medium text-slate-200 transition hover:bg-white/5">{link.label}</a>
             ))}
-            <a href="#contact" onClick={() => setMenuOpen(false)} className="mt-2 flex items-center justify-center gap-2 rounded-lg bg-[#E11D48] px-4 py-3 text-sm font-semibold text-white">Hablemos <ArrowUpRight size={16} /></a>
+            <a href="/#contact" onClick={() => setMenuOpen(false)} className="mt-2 flex items-center justify-center gap-2 rounded-lg bg-[#E11D48] px-4 py-3 text-sm font-semibold text-white">Hablemos <ArrowUpRight size={16} /></a>
           </div>
         </nav>
       )}
